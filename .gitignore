@@ -5,3 +5,8 @@ Ouvrir le calendrier.bat
 # on ignore tout le dossier, puis on autorise chaque épisode publié.
 videos/*
 !videos/jour01.mp4
+!videos/jour02.mp4
+!videos/jour03.mp4
+!videos/jour04.mp4
+!videos/jour05.mp4
+!videos/jour06.mp4
