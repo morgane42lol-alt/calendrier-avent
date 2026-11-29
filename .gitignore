@@ -1,0 +1,7 @@
+# Outil local, inutile en ligne
+Ouvrir le calendrier.bat
+
+# Les vidéos ne sont mises en ligne qu'une par une, à leur jour :
+# on ignore tout le dossier, puis on autorise chaque épisode publié.
+videos/*
+!videos/jour01.mp4

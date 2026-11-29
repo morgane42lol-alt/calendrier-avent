@@ -1,0 +1,45 @@
+/* ============================================================
+   CONFIGURATION DU CALENDRIER — c'est le seul fichier à modifier
+   ============================================================ */
+
+// Année du calendrier (décembre de cette année)
+const ANNEE = 2026;
+
+// Pour tester sans attendre décembre : mets une date, ex. "2026-12-05".
+// Remets null avant de mettre le site en ligne !
+const DATE_TEST = null;
+
+// Musique de fond. Laisse "" pour les chants de Noël en boîte à musique intégrés.
+// Pour mettre ta propre musique : dépose un mp3 dans le dossier et écris son chemin, ex. "musique/noel.mp3"
+const MUSIQUE = "";
+
+// Une vidéo par jour. Deux formats possibles :
+//   - un lien YouTube  : "https://www.youtube.com/watch?v=XXXXXXXXXXX" ou "https://youtu.be/XXXXXXXXXXX"
+//   - un fichier local : "videos/jour01.mp4"  (à déposer dans le dossier videos/)
+// "titre" est optionnel. Laisse url vide ("") si la vidéo n'est pas encore prête.
+const VIDEOS = {
+  1:  { titre: "Épisode 1", url: "videos/jour01.mp4" },
+  2:  { titre: "Épisode 2", url: "videos/jour02.mp4" },
+  3:  { titre: "Épisode 3", url: "videos/jour03.mp4" },
+  4:  { titre: "Épisode 4", url: "videos/jour04.mp4" },
+  5:  { titre: "Épisode 5", url: "videos/jour05.mp4" },
+  6:  { titre: "Épisode 6", url: "videos/jour06.mp4" },
+  7:  { titre: "", url: "" },
+  8:  { titre: "", url: "" },
+  9:  { titre: "", url: "" },
+  10: { titre: "", url: "" },
+  11: { titre: "", url: "" },
+  12: { titre: "", url: "" },
+  13: { titre: "", url: "" },
+  14: { titre: "", url: "" },
+  15: { titre: "", url: "" },
+  16: { titre: "", url: "" },
+  17: { titre: "", url: "" },
+  18: { titre: "", url: "" },
+  19: { titre: "", url: "" },
+  20: { titre: "", url: "" },
+  21: { titre: "", url: "" },
+  22: { titre: "", url: "" },
+  23: { titre: "", url: "" },
+  24: { titre: "", url: "" },
+};
