@@ -29,7 +29,7 @@ const VIDEOS = {
   9:  { titre: "Épisode 9", url: "videos/jour09.mp4" },
   10: { titre: "Épisode 10", url: "videos/jour10.mp4" },
   11: { titre: "Épisode 11", url: "videos/jour11.mp4" },
-  12: { titre: "", url: "" },
+  12: { titre: "Épisode 12", url: "videos/jour12.mp4" },
   13: { titre: "", url: "" },
   14: { titre: "", url: "" },
   15: { titre: "", url: "" },
