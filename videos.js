@@ -36,7 +36,7 @@ const VIDEOS = {
   16: { titre: "Épisode 16", url: "videos/jour16.mp4" },
   17: { titre: "Épisode 17", url: "videos/jour17.mp4" },
   18: { titre: "Épisode 18", url: "videos/jour18.mp4" },
-  19: { titre: "", url: "" },
+  19: { titre: "Épisode 19", url: "videos/jour19.mp4" },
   20: { titre: "", url: "" },
   21: { titre: "", url: "" },
   22: { titre: "", url: "" },
